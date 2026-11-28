@@ -125,6 +125,11 @@ With Command Line Tools 27.2, `swift build` needs the 26.5 SDK and the native bu
 SDKROOT=/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk SWIFT_BUILD_FLAGS="--build-system native" scripts/bundle-mas.sh
 ```
 
+## Contributing
+
+Issues and pull requests are welcome. Start with a [good first issue](https://github.com/s3onghyun/wound/issues?q=is%3Aopen+label%3A%22good+first+issue%22); [CONTRIBUTING.md](CONTRIBUTING.md) has the setup, the checks and how to claim an issue.
+기여 안내(한국어)도 [CONTRIBUTING.md](CONTRIBUTING.md#기여하기-한국어)에 있습니다.
+
 ## License
 
 MIT.
